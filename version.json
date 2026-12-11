@@ -1,10 +1,9 @@
 {
-  "version": "3.9.7",
-  "downloadUrl": "https://expo.dev/artifacts/eas/BeVi1YWiCC8LV3QCACDw1F6YVOx2wblQpdrqEY_qgFo.apk",
+  "version": "3.9.8",
+  "downloadUrl": "https://github.com/Oussama-Chaouki78/scanner/releases/download/v3.9.8/scanner-3.9.8.apk",
   "changes": [
-    "Mises à jour automatiques en arrière-plan à partir de cette version",
-    "Correction de l'affichage de l'écran Transfert d'inventaire"
+    "Correction de l'erreur « Module 'ImageLoader' not found » en choisissant une photo dans la galerie"
   ],
   "minSupportedVersion": "3.9.5",
-  "releaseDate": "2026-11-20"
+  "releaseDate": "2026-12-11"
 }
